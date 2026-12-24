@@ -40,11 +40,35 @@
   padding: 60px 32px;
 }
 .mask {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 28px 8px;
   font-family: monospace;
-  letter-spacing: 7px;
   font-weight: 700;
-  color: var(--green);
   font-size: 42px;
+  line-height: 56px;
+}
+.mask-slot {
+  position: relative;
+  width: 34px;
+  height: 60px;
+  border-bottom: 4px solid var(--green);
+}
+.mask-separator {
+  min-width: 18px;
+}
+.mask-hint {
+  color: var(--blue);
+}
+.mask-reminder {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  margin-top: 4px;
+  font-size: 24px;
+  line-height: 28px;
 }
 .answer {
   font-size: 42px;

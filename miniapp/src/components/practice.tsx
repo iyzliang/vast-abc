@@ -156,7 +156,10 @@ export function Quiz({
         answer: unknown ? null : answer,
       })
   }
-  const groups = q.mask.split(/[ '\-]+/).filter(Boolean)
+  // 分隔符沿用题面，不占字母格。提示字母仍占原位，提交时保留输入原文。
+  const letters = answer.match(/[\p{L}\p{N}]/gu) ?? []
+  const groups = q.mask.match(/[_\p{L}\p{N}]+/gu) ?? []
+  let position = 0
   return (
     <View className="stack center">
       <View className="panel quiz-card stack">
@@ -167,10 +170,32 @@ export function Quiz({
           </View>
         ))}
         <View className="muted">
-          {q.letter_count} 个字母
+          {letters.length} / {q.letter_count} 个字母
           {groups.length > 1 ? ' · ' + groups.map((s) => s.length).join(' + ') : ''}
+          {letters.length > q.letter_count && (
+            <Text className="red"> · 多了 {letters.length - q.letter_count} 个</Text>
+          )}
         </View>
-        <View className="mask wrap">{q.mask}</View>
+        <View className="mask">
+          {Array.from(q.mask, (char, index) => {
+            if (!/[_\p{L}\p{N}]/u.test(char))
+              return (
+                <Text key={index} className="mask-separator">
+                  {char}
+                </Text>
+              )
+            const typed = letters[position++]
+            const hint = char === '_' ? '' : char
+            return (
+              <View key={index} className="mask-slot">
+                {typed || <Text className="mask-hint">{hint}</Text>}
+                {typed && hint && typed.toLowerCase() !== hint.toLowerCase() && (
+                  <Text className="mask-hint mask-reminder">{hint}</Text>
+                )}
+              </View>
+            )
+          })}
+        </View>
       </View>
       <Input
         className="field answer"
