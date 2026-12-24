@@ -1,0 +1,38 @@
+{
+  "name": "vast-abc-miniapp",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev:weapp": "taro build --type weapp --watch",
+    "build:weapp": "taro build --type weapp",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tarojs/components": "4.3.3",
+    "@tarojs/helper": "4.3.3",
+    "@tarojs/plugin-framework-react": "4.3.3",
+    "@tarojs/plugin-platform-weapp": "4.3.3",
+    "@tarojs/react": "4.3.3",
+    "@tarojs/runtime": "4.3.3",
+    "@tarojs/shared": "4.3.3",
+    "@tarojs/taro": "4.3.3",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.26.0",
+    "@babel/preset-react": "^7.29.17",
+    "@tarojs/cli": "4.3.3",
+    "@tarojs/service": "4.3.3",
+    "@tarojs/vite-runner": "4.3.3",
+    "@types/node": "^22.12.0",
+    "@types/react": "^18.3.18",
+    "@vitejs/plugin-react": "^4.4.0",
+    "babel-preset-taro": "4.3.3",
+    "dotenv": "^16.6.1",
+    "postcss": "^8.5.1",
+    "prettier": "^3.5.0",
+    "typescript": "^5.8.0",
+    "vite": "^4.5.5"
+  }
+}

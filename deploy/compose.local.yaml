@@ -1,0 +1,11 @@
+name: vast-abc-local
+
+services:
+  api:
+    environment:
+      APP_ENV: development
+      ALLOW_DEV_LOGIN: "1"
+    ports:
+      - "127.0.0.1:8000:8000"
+  gateway:
+    profiles: [https]

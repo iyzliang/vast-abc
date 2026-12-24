@@ -1,0 +1,47 @@
+.filters {
+  white-space: nowrap;
+  width: 100%;
+}
+.filter {
+  display: inline-flex;
+  min-width: 112px;
+  padding: 0 24px;
+  margin-right: 12px;
+  border-radius: 24px;
+  background: #f2f6f3;
+  color: var(--muted);
+  font-size: 28px;
+}
+.filter.selected {
+  background: var(--leaf);
+  color: var(--green);
+  box-shadow: inset 0 0 0 3px #8bd19c;
+}
+.word-row {
+  padding: 24px 0;
+}
+.checkbox {
+  width: 46px;
+  height: 46px;
+  line-height: 42px;
+  text-align: center;
+  border: 3px solid var(--border);
+  border-radius: 14px;
+}
+.checkbox.checked {
+  color: #fff;
+  background: var(--green);
+  border-color: var(--green);
+}
+.selection-bar {
+  position: sticky;
+  bottom: 0;
+  padding: 12px 0;
+  background: white;
+  border-top: 3px solid var(--border);
+  font-size: 28px;
+}
+.selection-bar .spread {
+  gap: 10px;
+  flex-wrap: wrap;
+}

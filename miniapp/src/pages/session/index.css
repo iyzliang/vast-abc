@@ -1,0 +1,77 @@
+.study-screen {
+  height: 100vh;
+  min-height: 850px;
+}
+.deck {
+  flex: 1;
+  min-height: 0;
+}
+.flash {
+  flex: 1;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+}
+.flash-scroll {
+  height: 100%;
+  width: 100%;
+}
+.flash-content {
+  min-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 42px 30px;
+}
+.flash-content > .stack {
+  width: 100%;
+}
+.spelling {
+  font-size: 72px;
+  line-height: 1.18;
+  color: #134d36;
+  font-family: 'Avenir Next', sans-serif;
+  font-weight: 750;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+.quiz-card {
+  padding: 60px 32px;
+}
+.mask {
+  font-family: monospace;
+  letter-spacing: 7px;
+  font-weight: 700;
+  color: var(--green);
+  font-size: 42px;
+}
+.answer {
+  font-size: 42px;
+  height: 122px;
+  text-align: center;
+  border-color: #98c8ad;
+}
+.alignment {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.letter {
+  font-family: monospace;
+  font-size: 42px;
+  text-align: center;
+  min-width: 38px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.changed view:first-child {
+  background: #ffe9e4;
+  color: var(--red);
+  font-weight: bold;
+}
+.changed view:last-child {
+  background: var(--leaf);
+  color: var(--green);
+  font-weight: bold;
+}

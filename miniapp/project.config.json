@@ -1,0 +1,14 @@
+{
+  "miniprogramRoot": "dist/",
+  "projectname": "vast-abc",
+  "description": "Vast ABC 背单词",
+  "appid": "wxdd339c8186af23a7",
+  "compileType": "miniprogram",
+  "setting": {
+    "es6": false,
+    "postcss": false,
+    "minified": true,
+    "enhance": false,
+    "urlCheck": true
+  }
+}

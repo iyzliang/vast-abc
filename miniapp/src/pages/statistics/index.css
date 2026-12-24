@@ -1,0 +1,55 @@
+.tabstrip {
+  min-width: 288px;
+}
+.chart {
+  display: flex;
+  gap: 6px;
+  height: 260px;
+}
+.column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: center;
+}
+.bar {
+  margin: 0 auto;
+  background: #f0f6f1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  border-radius: 18px;
+  overflow: hidden;
+  flex: 1;
+  width: 100%;
+  max-width: 52px;
+}
+.review-fill {
+  background: #5d98df;
+}
+.new-fill {
+  background: #35b45a;
+}
+.review-key {
+  color: var(--blue);
+}
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  gap: 6px;
+}
+.calendar button {
+  font-size: 28px;
+  font-weight: 500;
+  border-radius: 24px;
+}
+.calendar .studied {
+  color: var(--green);
+  font-weight: 750;
+  background: var(--leaf);
+}
+.calendar .day-active {
+  box-shadow: inset 0 0 0 3px var(--green);
+}

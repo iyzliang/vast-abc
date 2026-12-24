@@ -1,0 +1,3 @@
+在 backend 目录指定目标 PostgreSQL 连接后，通过 uv run alembic upgrade head 应用迁移。
+使用 uv run alembic check 比对模型与数据库。新增迁移后人工检查升级和回退操作。
+Compose 通过独立 migrate 服务执行迁移，数据库与后端镜像的更新步骤见 deploy/README.md。

@@ -1,0 +1,55 @@
+.settings-icon {
+  width: 88px;
+  margin-right: -16px;
+}
+.settings-icon image {
+  width: 48px;
+  height: 48px;
+}
+.hero {
+  overflow: hidden;
+  padding: 0;
+}
+.hero .landscape {
+  border-radius: 0;
+}
+.hero-body {
+  padding: 32px;
+  gap: 20px;
+}
+.hero .notice {
+  padding: 14px 20px;
+  text-align: center;
+}
+.hero .outline {
+  min-height: 88px;
+  font-size: 30px;
+}
+.practice {
+  flex: 1;
+  gap: 12px;
+  flex-direction: column;
+  padding: 22px 0;
+  border-radius: 30px;
+  font-size: 28px;
+  border: 3px solid #d7eaff;
+  box-shadow: 0 5px 0 #d7eaff;
+  background: #f2f8ff;
+  color: #225a90;
+}
+.practice image {
+  width: 72px;
+  height: 72px;
+}
+.practice.quiz {
+  border-color: #ffe7b2;
+  box-shadow: 0 5px 0 #ffe7b2;
+  background: #fff9e8;
+  color: #834c08;
+}
+.practice.mistakes {
+  border-color: #ffd9cf;
+  box-shadow: 0 5px 0 #ffd9cf;
+  background: #fff5f1;
+  color: #9d3828;
+}

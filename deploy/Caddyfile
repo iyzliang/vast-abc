@@ -1,0 +1,8 @@
+{
+	admin off
+	auto_https disable_redirects
+}
+
+https://{$DOMAIN} {
+	reverse_proxy api:8000
+}

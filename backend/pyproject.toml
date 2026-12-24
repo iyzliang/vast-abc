@@ -1,0 +1,24 @@
+[project]
+name = "vast-abc"
+version = "0.1.0"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "alembic>=1.15,<2",
+    "defusedxml>=0.7,<1",
+    "fastapi>=0.121,<1",
+    "httpx>=0.28,<1",
+    "openpyxl>=3.1,<4",
+    "psycopg[binary]>=3.2,<4",
+    "pydantic>=2.10,<3",
+    "python-dotenv>=1.0,<2",
+    "python-multipart>=0.0.20,<1",
+    "sqlalchemy>=2.0.40,<2.1",
+    "uvicorn>=0.34,<1",
+]
+
+[dependency-groups]
+dev = ["ruff>=0.11,<1"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
